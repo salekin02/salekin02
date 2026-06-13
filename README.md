@@ -11,7 +11,7 @@
 ---
 
 - 🔭 Currently a **Senior Frontend Engineer at JustGo**
-- 🏆 Former tech lead at **Roxnor** — led sprint planning, architecture decisions, and mentored engineers
+- 🏆 Former frontend lead at **Roxnor** — led sprint planning, architecture decisions, and mentored engineers
 - 🛠️ Built large-scale products across HR, community, and AI writing domains
 - 💬 Ask me about **React, TypeScript, Next.js, system design, and frontend architecture**
 - 📦 Published an npm package: **[Parallel Router](https://github.com/salekin02)**
